@@ -1,0 +1,22 @@
+{
+  "_comment": "Boîtiers simulés. taxi_id et device_key doivent correspondre aux taxis créés par le seeder de l'API. misuse_probability = probabilité qu'une activité soit un scénario de fraude.",
+  "taxis": [
+    { "taxi_id": "CASA-PT-1287", "device_key": "demo-key-1287", "name": "Taxi n° 1287", "misuse_probability": 0.0 },
+    { "taxi_id": "CASA-PT-2045", "device_key": "demo-key-2045", "name": "Taxi n° 2045", "misuse_probability": 0.35,
+      "scenarios": ["meter_off_ride", "meter_off_mid_trip"] },
+    { "taxi_id": "CASA-PT-3519", "device_key": "demo-key-3519", "name": "Taxi n° 3519", "misuse_probability": 0.35,
+      "scenarios": ["unplug", "low_fare", "meter_off_ride"] }
+  ],
+  "scenario_weights": {
+    "meter_off_ride": 3,
+    "meter_off_mid_trip": 2,
+    "unplug": 2,
+    "low_fare": 2
+  },
+  "driving": {
+    "day_speed_kmh": [22, 48],
+    "night_speed_kmh": [30, 60],
+    "traffic_light_probability": 0.05,
+    "traffic_light_seconds": [10, 25]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_comment": "Tarif petit taxi Casablanca (valeurs de démonstration, à ajuster selon l'arrêté préfectoral en vigueur). Partagé par le simulateur et l'API.",
+  "city": "Casablanca",
+  "currency": "MAD",
+  "base_fare": 1.40,
+  "per_km": 2.50,
+  "waiting_per_minute": 0.60,
+  "waiting_speed_kmh": 10,
+  "minimum_fare": 7.50,
+  "night_multiplier": 1.5,
+  "night_start": "20:00",
+  "night_end": "06:00",
+  "meter_step": 0.10
+}

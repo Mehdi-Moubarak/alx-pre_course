@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+api/vendor
+api/.env
+api/storage/logs/*
+api/database/database.sqlite
+.git
+api/bootstrap/cache/*.php
